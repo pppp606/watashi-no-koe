@@ -1,0 +1,113 @@
+name: WatashiNoKoe
+options:
+  bundleIdPrefix: local.watashi
+  deploymentTarget: { iOS: "18.0" }
+  developmentLanguage: ja
+  createIntermediateGroups: true
+configFiles:
+  Debug: Signing.xcconfig
+  Release: Signing.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    KOE_TEST_VOICES: "NO" # YES なら標準の声と経路確認の音も一覧に出す（計測用）
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
+packages:
+  KoeCore: { path: Packages/KoeCore }
+  IrodoriTTS:
+    url: https://github.com/Corvelis/irodori-tts-coreml.git
+    exactVersion: 0.5.0
+targetTemplates:
+  BenchApp:
+    type: application
+    platform: iOS
+    sources: [App, Shared]
+    dependencies:
+      - { package: KoeCore, product: KoeCore }
+      - { package: IrodoriTTS, product: IrodoriTTSV5 }
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.watashi.koe
+        PRODUCT_MODULE_NAME: KoeApp
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+targets:
+  # 通常アプリだけ。App Group を使わない
+  WatashiNoKoe:
+    templates: [BenchApp]
+    info:
+      path: Generated/App-Info.plist
+      properties: &appInfo
+        CFBundleDisplayName: 私の声
+        CFBundleDevelopmentRegion: ja
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIUserInterfaceStyle: Light
+  # 拡張ありの通常アプリ。App Group が必要なので、実機では開発者アカウントへの App ID / App Group の登録が要る
+  WatashiNoKoeFull:
+    templates: [BenchApp]
+    dependencies:
+      - target: KoeIrodoriVoice
+    entitlements:
+      path: Generated/App.entitlements
+      properties: { com.apple.security.application-groups: [group.local.watashi.koe] }
+    info:
+      path: Generated/AppFull-Info.plist
+      properties:
+        <<: *appInfo
+        KoeAppGroup: group.local.watashi.koe
+  KoeIrodoriVoice:
+    type: app-extension
+    platform: iOS
+    sources: [Extension/KoeAudioUnit.swift, Extension/Irodori, Shared/Engines.swift, Shared/Probe.swift, Shared/Voices.swift, Shared/IrodoriSynthesizer.swift]
+    dependencies:
+      - { package: KoeCore, product: KoeCore }
+      - { package: IrodoriTTS, product: IrodoriTTSV5 }
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: local.watashi.koe.irodori } }
+    entitlements:
+      path: Generated/Irodori.entitlements
+      properties: { com.apple.security.application-groups: [group.local.watashi.koe] }
+    info:
+      path: Generated/Irodori-Info.plist
+      properties:
+        CFBundleDisplayName: 私の声 Irodori
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        KoeAppGroup: group.local.watashi.koe
+        KoeModel: irodori
+        KoeTestVoices: $(KOE_TEST_VOICES)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.AudioUnit
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KoeAudioUnitFactory
+          NSExtensionAttributes:
+            AudioComponents:
+              - { type: ausp, subtype: irod, manufacturer: Wtsh, name: "Watashi: Koe Irodori", description: Irodori, version: 1, sandboxSafe: true, factoryFunction: $(PRODUCT_MODULE_NAME).KoeAudioUnitFactory, tags: [Speech Synthesizer] }
+  KoeCaller:
+    type: application
+    platform: iOS
+    sources: [Caller, Shared/Engines.swift, Shared/Probe.swift]
+    dependencies:
+      - { package: KoeCore, product: KoeCore }
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: local.watashi.koecaller } }
+    info:
+      path: Generated/Caller-Info.plist
+      properties:
+        <<: *appInfo
+        CFBundleDisplayName: 声の呼び出し
+        UIBackgroundModes: [audio]
+schemes:
+  WatashiNoKoeFull:
+    build: { targets: { WatashiNoKoeFull: all } }
+    run: { config: Release, debugEnabled: false }
+  KoeCaller:
+    build: { targets: { KoeCaller: all } }
+    run: { config: Release, debugEnabled: false }
+  WatashiNoKoe:
+    build: { targets: { WatashiNoKoe: all } }
+    run: { config: Release, debugEnabled: false }

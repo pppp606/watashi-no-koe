@@ -1,0 +1,813 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04DB31F16117ABA064FD72A2 /* Bench.swift in Sources */ = {isa = PBXBuildFile; fileRef = 451741891A5E4FBC268BC75F /* Bench.swift */; };
+		0F33164F739B976B463C23B8 /* KoeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1ED3A95DD23794F41890AFFD /* KoeCore */; };
+		188C4F8B9EE88807CF87D6EB /* IrodoriTTSV5 in Frameworks */ = {isa = PBXBuildFile; productRef = 1E1CD6DA76B664D9D4779764 /* IrodoriTTSV5 */; };
+		1A21071FB23E830304226396 /* KoeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9EC53FD6EF222B52AABA51A /* KoeApp.swift */; };
+		2DE7544921EDC94FE0F631D9 /* IrodoriSynthesizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BBBF97288F5B8A2872B16D /* IrodoriSynthesizer.swift */; };
+		333874FE0F517D3BE8E2F59E /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 765B4A7DF6D0E7B5222452FC /* AppIcon.icon */; };
+		5E40D9F6B5746BA098EB9F0A /* KoeAudioUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61CB115C6A64FAAB3DFBD3E1 /* KoeAudioUnit.swift */; };
+		5E7E4C7D290485B907288775 /* Voices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4585E873C997CC65AA33FCF3 /* Voices.swift */; };
+		631636E04C9D43F89353FD9A /* KoeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 338B0C369A5519A2409B38B4 /* KoeCore */; };
+		66411719EA8569641A51EA04 /* KoeIrodoriVoice.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C2289EC2080E7E05B9D5B2BD /* KoeIrodoriVoice.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6A6008EAE56DDF4EA3E88F67 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6AA79D4B27F6AD24B98EC5DB /* Assets.xcassets */; };
+		82AA2BA873CD7DBF29FDF1DA /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CCD8800BF935E59CDEABED9 /* Player.swift */; };
+		8AACF37B645EB1402B28A661 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CCD8800BF935E59CDEABED9 /* Player.swift */; };
+		8AF5643F606E30EDF644FD54 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 765B4A7DF6D0E7B5222452FC /* AppIcon.icon */; };
+		9466CFBE041946E7A1139BCF /* IrodoriTTSV5 in Frameworks */ = {isa = PBXBuildFile; productRef = 6046D75DE1791040F761526B /* IrodoriTTSV5 */; };
+		99501CBEE2292BB26D3B0F52 /* Engines.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AAB34F0FC0580DC8B5499E /* Engines.swift */; };
+		99B6504AC879DB1F9A53186C /* Engines.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AAB34F0FC0580DC8B5499E /* Engines.swift */; };
+		A0417FF6F189FAFF06D5FA9E /* Probe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A2605FBBCE4D1C822AB73F /* Probe.swift */; };
+		A0639AD386C33FF8D78AA956 /* Voices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4585E873C997CC65AA33FCF3 /* Voices.swift */; };
+		A1B3ABAF8FA75E1F63A47B8E /* KoeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9C30F1196A6907E941878DB5 /* KoeCore */; };
+		A4C89D9CBA71D3DF6F99B95D /* IrodoriSynthesizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BBBF97288F5B8A2872B16D /* IrodoriSynthesizer.swift */; };
+		AD1D6BDF0FE01E4B8380B623 /* KoeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9EC53FD6EF222B52AABA51A /* KoeApp.swift */; };
+		AF8F799FD07DEA8B677088CD /* Engines.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AAB34F0FC0580DC8B5499E /* Engines.swift */; };
+		B07B5FC97C524F4D97481328 /* Bench.swift in Sources */ = {isa = PBXBuildFile; fileRef = 451741891A5E4FBC268BC75F /* Bench.swift */; };
+		B49238428E495542336EE178 /* ModelSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98A64FF88DC31A2924F350C4 /* ModelSetup.swift */; };
+		B7DB19E46E512BC9898838B5 /* Engines.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AAB34F0FC0580DC8B5499E /* Engines.swift */; };
+		B919D1EBD6D41B7161115971 /* Voices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4585E873C997CC65AA33FCF3 /* Voices.swift */; };
+		C2A395A53811DFFBDBF8BC6F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6AA79D4B27F6AD24B98EC5DB /* Assets.xcassets */; };
+		C6935F282AE49BD76B0F4227 /* Probe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A2605FBBCE4D1C822AB73F /* Probe.swift */; };
+		C6C3371C482229D4B4EE556F /* IrodoriSynthesizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BBBF97288F5B8A2872B16D /* IrodoriSynthesizer.swift */; };
+		CD0EC889E682E33B8770EF0C /* ModelSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98A64FF88DC31A2924F350C4 /* ModelSetup.swift */; };
+		D0ABF489B399BCD88D00EC1A /* Probe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A2605FBBCE4D1C822AB73F /* Probe.swift */; };
+		D462F68693D4495D40923215 /* Probe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A2605FBBCE4D1C822AB73F /* Probe.swift */; };
+		DA4D5CF6E393E687FB18EDA2 /* KoeCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7A804E349207C9EF1C46328A /* KoeCore */; };
+		EF39F2E9531587727634D269 /* IrodoriTTSV5 in Frameworks */ = {isa = PBXBuildFile; productRef = 68CD50929FFAF8D449EA8954 /* IrodoriTTSV5 */; };
+		F771C6CE378E0435EBBEB024 /* VoiceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E5D9AE818A71A42C1E90D1B /* VoiceModel.swift */; };
+		FF8288C2592DF424D161D666 /* CallerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D1B05EA8D6FE3B8DF00D8BE /* CallerApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ECCBF681FACCE953652BA4F7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1D4FDD9396FAA536A0B84AFD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4CF865119E9F678E4A0D686;
+			remoteInfo = KoeIrodoriVoice;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3EDC4BAA57B9916839E4FB58 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				66411719EA8569641A51EA04 /* KoeIrodoriVoice.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		42A2605FBBCE4D1C822AB73F /* Probe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Probe.swift; sourceTree = "<group>"; };
+		451741891A5E4FBC268BC75F /* Bench.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bench.swift; sourceTree = "<group>"; };
+		4585E873C997CC65AA33FCF3 /* Voices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Voices.swift; sourceTree = "<group>"; };
+		4B5D536A30F1033D5A038FF8 /* KoeCaller.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KoeCaller.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		586B11F6F9E9667BD2C58277 /* KoeCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = KoeCore; path = Packages/KoeCore; sourceTree = SOURCE_ROOT; };
+		61CB115C6A64FAAB3DFBD3E1 /* KoeAudioUnit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoeAudioUnit.swift; sourceTree = "<group>"; };
+		6AA79D4B27F6AD24B98EC5DB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		765B4A7DF6D0E7B5222452FC /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		7E5D9AE818A71A42C1E90D1B /* VoiceModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceModel.swift; sourceTree = "<group>"; };
+		89994586D85CCCD073F6A4D3 /* WatashiNoKoeFull.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WatashiNoKoeFull.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8CCD8800BF935E59CDEABED9 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		98A64FF88DC31A2924F350C4 /* ModelSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelSetup.swift; sourceTree = "<group>"; };
+		9D1B05EA8D6FE3B8DF00D8BE /* CallerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallerApp.swift; sourceTree = "<group>"; };
+		B6AAB34F0FC0580DC8B5499E /* Engines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engines.swift; sourceTree = "<group>"; };
+		C2289EC2080E7E05B9D5B2BD /* KoeIrodoriVoice.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = KoeIrodoriVoice.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E82193F4536E39D7FE1EDAC0 /* WatashiNoKoe.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WatashiNoKoe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7BBBF97288F5B8A2872B16D /* IrodoriSynthesizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IrodoriSynthesizer.swift; sourceTree = "<group>"; };
+		F9EC53FD6EF222B52AABA51A /* KoeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoeApp.swift; sourceTree = "<group>"; };
+		"TEMP_F1CBE66A-FCE1-4339-9B5E-18ABF7E1B47D" /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0136B9939AF707A0A07B069A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F33164F739B976B463C23B8 /* KoeCore in Frameworks */,
+				9466CFBE041946E7A1139BCF /* IrodoriTTSV5 in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3373F813D8FDEFD1E36118C9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA4D5CF6E393E687FB18EDA2 /* KoeCore in Frameworks */,
+				188C4F8B9EE88807CF87D6EB /* IrodoriTTSV5 in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		39C308D22D0C743ABA18F088 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B3ABAF8FA75E1F63A47B8E /* KoeCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		487F090B81E600B1B7607A27 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				631636E04C9D43F89353FD9A /* KoeCore in Frameworks */,
+				EF39F2E9531587727634D269 /* IrodoriTTSV5 in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		22F86EAE4696670A8129D131 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				765B4A7DF6D0E7B5222452FC /* AppIcon.icon */,
+				6AA79D4B27F6AD24B98EC5DB /* Assets.xcassets */,
+				451741891A5E4FBC268BC75F /* Bench.swift */,
+				F9EC53FD6EF222B52AABA51A /* KoeApp.swift */,
+				98A64FF88DC31A2924F350C4 /* ModelSetup.swift */,
+				8CCD8800BF935E59CDEABED9 /* Player.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3E3EC10CCC7068AC14E5C4C2 /* Irodori */ = {
+			isa = PBXGroup;
+			children = (
+				7E5D9AE818A71A42C1E90D1B /* VoiceModel.swift */,
+			);
+			path = Irodori;
+			sourceTree = "<group>";
+		};
+		6A2144CB0046C8B5788981BF /* Caller */ = {
+			isa = PBXGroup;
+			children = (
+				9D1B05EA8D6FE3B8DF00D8BE /* CallerApp.swift */,
+			);
+			path = Caller;
+			sourceTree = "<group>";
+		};
+		825311B4E643EFF8C3981F20 = {
+			isa = PBXGroup;
+			children = (
+				22F86EAE4696670A8129D131 /* App */,
+				6A2144CB0046C8B5788981BF /* Caller */,
+				B61C07D5378AE62E95AA54B7 /* Extension */,
+				A53A1E8477A8C71CC289D9BE /* Packages */,
+				E5191AFFE3C52ABA2CF1787A /* Shared */,
+				EB97451F986461D4B5363407 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A53A1E8477A8C71CC289D9BE /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				586B11F6F9E9667BD2C58277 /* KoeCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		B61C07D5378AE62E95AA54B7 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				61CB115C6A64FAAB3DFBD3E1 /* KoeAudioUnit.swift */,
+				3E3EC10CCC7068AC14E5C4C2 /* Irodori */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		E5191AFFE3C52ABA2CF1787A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B6AAB34F0FC0580DC8B5499E /* Engines.swift */,
+				F7BBBF97288F5B8A2872B16D /* IrodoriSynthesizer.swift */,
+				42A2605FBBCE4D1C822AB73F /* Probe.swift */,
+				4585E873C997CC65AA33FCF3 /* Voices.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		EB97451F986461D4B5363407 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B5D536A30F1033D5A038FF8 /* KoeCaller.app */,
+				C2289EC2080E7E05B9D5B2BD /* KoeIrodoriVoice.appex */,
+				E82193F4536E39D7FE1EDAC0 /* WatashiNoKoe.app */,
+				89994586D85CCCD073F6A4D3 /* WatashiNoKoeFull.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		"TEMP_D62F9CB4-7AAD-4D43-8692-6756CE35E076" /* watashi-no-koe */ = {
+			isa = PBXGroup;
+			children = (
+				"TEMP_F1CBE66A-FCE1-4339-9B5E-18ABF7E1B47D" /* Signing.xcconfig */,
+			);
+			path = "watashi-no-koe";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1C791726E2474F51D8CC7686 /* KoeCaller */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0E087DED2E9CF203771CA03 /* Build configuration list for PBXNativeTarget "KoeCaller" */;
+			buildPhases = (
+				8C90402791CD2F64EA60E09F /* Sources */,
+				39C308D22D0C743ABA18F088 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KoeCaller;
+			packageProductDependencies = (
+				9C30F1196A6907E941878DB5 /* KoeCore */,
+			);
+			productName = KoeCaller;
+			productReference = 4B5D536A30F1033D5A038FF8 /* KoeCaller.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9837325C60C981B9FC7A6DD2 /* WatashiNoKoe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 346FA33079BCA4342BD1494A /* Build configuration list for PBXNativeTarget "WatashiNoKoe" */;
+			buildPhases = (
+				8B318A4395B6C90BF947D5F2 /* Sources */,
+				A7EA09A340B7AB843B94BD96 /* Resources */,
+				0136B9939AF707A0A07B069A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WatashiNoKoe;
+			packageProductDependencies = (
+				1ED3A95DD23794F41890AFFD /* KoeCore */,
+				6046D75DE1791040F761526B /* IrodoriTTSV5 */,
+			);
+			productName = WatashiNoKoe;
+			productReference = E82193F4536E39D7FE1EDAC0 /* WatashiNoKoe.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C4CF865119E9F678E4A0D686 /* KoeIrodoriVoice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4480D084F1A973170D922451 /* Build configuration list for PBXNativeTarget "KoeIrodoriVoice" */;
+			buildPhases = (
+				4C835E0EEA4349991562D2B1 /* Sources */,
+				3373F813D8FDEFD1E36118C9 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KoeIrodoriVoice;
+			packageProductDependencies = (
+				7A804E349207C9EF1C46328A /* KoeCore */,
+				1E1CD6DA76B664D9D4779764 /* IrodoriTTSV5 */,
+			);
+			productName = KoeIrodoriVoice;
+			productReference = C2289EC2080E7E05B9D5B2BD /* KoeIrodoriVoice.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C5442B8D8C07A996D01A97F3 /* WatashiNoKoeFull */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 51EB0354663D8CFC311CEF16 /* Build configuration list for PBXNativeTarget "WatashiNoKoeFull" */;
+			buildPhases = (
+				8156C6B92D43FD6FA9F284B3 /* Sources */,
+				1A7311E2B692F61F873B9CE7 /* Resources */,
+				487F090B81E600B1B7607A27 /* Frameworks */,
+				3EDC4BAA57B9916839E4FB58 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9FECE8BB8815AE36659FC316 /* PBXTargetDependency */,
+			);
+			name = WatashiNoKoeFull;
+			packageProductDependencies = (
+				338B0C369A5519A2409B38B4 /* KoeCore */,
+				68CD50929FFAF8D449EA8954 /* IrodoriTTSV5 */,
+			);
+			productName = WatashiNoKoeFull;
+			productReference = 89994586D85CCCD073F6A4D3 /* WatashiNoKoeFull.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1D4FDD9396FAA536A0B84AFD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1C791726E2474F51D8CC7686 = {
+						ProvisioningStyle = Automatic;
+					};
+					9837325C60C981B9FC7A6DD2 = {
+						ProvisioningStyle = Automatic;
+					};
+					C4CF865119E9F678E4A0D686 = {
+						ProvisioningStyle = Automatic;
+					};
+					C5442B8D8C07A996D01A97F3 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 297B0BC3A5EF9C0279DC674A /* Build configuration list for PBXProject "WatashiNoKoe" */;
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ja,
+			);
+			mainGroup = 825311B4E643EFF8C3981F20;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				65983F16D0635B4FBC2ADD27 /* XCRemoteSwiftPackageReference "irodori-tts-coreml" */,
+				780F329EC54C180944453499 /* XCLocalSwiftPackageReference "Packages/KoeCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EB97451F986461D4B5363407 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9837325C60C981B9FC7A6DD2 /* WatashiNoKoe */,
+				C5442B8D8C07A996D01A97F3 /* WatashiNoKoeFull */,
+				C4CF865119E9F678E4A0D686 /* KoeIrodoriVoice */,
+				1C791726E2474F51D8CC7686 /* KoeCaller */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A7311E2B692F61F873B9CE7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8AF5643F606E30EDF644FD54 /* AppIcon.icon in Resources */,
+				6A6008EAE56DDF4EA3E88F67 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7EA09A340B7AB843B94BD96 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				333874FE0F517D3BE8E2F59E /* AppIcon.icon in Resources */,
+				C2A395A53811DFFBDBF8BC6F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4C835E0EEA4349991562D2B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99501CBEE2292BB26D3B0F52 /* Engines.swift in Sources */,
+				A4C89D9CBA71D3DF6F99B95D /* IrodoriSynthesizer.swift in Sources */,
+				5E40D9F6B5746BA098EB9F0A /* KoeAudioUnit.swift in Sources */,
+				C6935F282AE49BD76B0F4227 /* Probe.swift in Sources */,
+				F771C6CE378E0435EBBEB024 /* VoiceModel.swift in Sources */,
+				5E7E4C7D290485B907288775 /* Voices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8156C6B92D43FD6FA9F284B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B07B5FC97C524F4D97481328 /* Bench.swift in Sources */,
+				99B6504AC879DB1F9A53186C /* Engines.swift in Sources */,
+				2DE7544921EDC94FE0F631D9 /* IrodoriSynthesizer.swift in Sources */,
+				AD1D6BDF0FE01E4B8380B623 /* KoeApp.swift in Sources */,
+				B49238428E495542336EE178 /* ModelSetup.swift in Sources */,
+				82AA2BA873CD7DBF29FDF1DA /* Player.swift in Sources */,
+				D0ABF489B399BCD88D00EC1A /* Probe.swift in Sources */,
+				B919D1EBD6D41B7161115971 /* Voices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8B318A4395B6C90BF947D5F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04DB31F16117ABA064FD72A2 /* Bench.swift in Sources */,
+				B7DB19E46E512BC9898838B5 /* Engines.swift in Sources */,
+				C6C3371C482229D4B4EE556F /* IrodoriSynthesizer.swift in Sources */,
+				1A21071FB23E830304226396 /* KoeApp.swift in Sources */,
+				CD0EC889E682E33B8770EF0C /* ModelSetup.swift in Sources */,
+				8AACF37B645EB1402B28A661 /* Player.swift in Sources */,
+				D462F68693D4495D40923215 /* Probe.swift in Sources */,
+				A0639AD386C33FF8D78AA956 /* Voices.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C90402791CD2F64EA60E09F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF8288C2592DF424D161D666 /* CallerApp.swift in Sources */,
+				AF8F799FD07DEA8B677088CD /* Engines.swift in Sources */,
+				A0417FF6F189FAFF06D5FA9E /* Probe.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9FECE8BB8815AE36659FC316 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C4CF865119E9F678E4A0D686 /* KoeIrodoriVoice */;
+			targetProxy = ECCBF681FACCE953652BA4F7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		50FD62292F1111F48815600E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Generated/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.watashi.koe;
+				PRODUCT_MODULE_NAME = KoeApp;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5210BE772719E13B4C07E593 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = "TEMP_F1CBE66A-FCE1-4339-9B5E-18ABF7E1B47D" /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				KOE_TEST_VOICES = NO;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5A508D1937B31CEED7D96D16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Generated/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.watashi.koe;
+				PRODUCT_MODULE_NAME = KoeApp;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7F5BEE4EB161AFF5A3118C21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = "TEMP_F1CBE66A-FCE1-4339-9B5E-18ABF7E1B47D" /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				KOE_TEST_VOICES = NO;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		91BC5A99A9FCA6CEA7A17EFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Generated/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Generated/AppFull-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.watashi.koe;
+				PRODUCT_MODULE_NAME = KoeApp;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A0810E447C2C4D5529774C72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Generated/Caller-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.watashi.koecaller;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C2DCB8C4495E6FA500B25D45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Generated/Irodori.entitlements;
+				INFOPLIST_FILE = "Generated/Irodori-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.watashi.koe.irodori;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D418A0EFF47C174D5A3D37AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Generated/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Generated/AppFull-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.watashi.koe;
+				PRODUCT_MODULE_NAME = KoeApp;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E07025A495C2EA4BFF929BC4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Generated/Irodori.entitlements;
+				INFOPLIST_FILE = "Generated/Irodori-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.watashi.koe.irodori;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FA3B48EA48EF3E2820C3E594 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Generated/Caller-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.watashi.koecaller;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		297B0BC3A5EF9C0279DC674A /* Build configuration list for PBXProject "WatashiNoKoe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5210BE772719E13B4C07E593 /* Debug */,
+				7F5BEE4EB161AFF5A3118C21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		346FA33079BCA4342BD1494A /* Build configuration list for PBXNativeTarget "WatashiNoKoe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50FD62292F1111F48815600E /* Debug */,
+				5A508D1937B31CEED7D96D16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4480D084F1A973170D922451 /* Build configuration list for PBXNativeTarget "KoeIrodoriVoice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C2DCB8C4495E6FA500B25D45 /* Debug */,
+				E07025A495C2EA4BFF929BC4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		51EB0354663D8CFC311CEF16 /* Build configuration list for PBXNativeTarget "WatashiNoKoeFull" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91BC5A99A9FCA6CEA7A17EFD /* Debug */,
+				D418A0EFF47C174D5A3D37AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D0E087DED2E9CF203771CA03 /* Build configuration list for PBXNativeTarget "KoeCaller" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA3B48EA48EF3E2820C3E594 /* Debug */,
+				A0810E447C2C4D5529774C72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		780F329EC54C180944453499 /* XCLocalSwiftPackageReference "Packages/KoeCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/KoeCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		65983F16D0635B4FBC2ADD27 /* XCRemoteSwiftPackageReference "irodori-tts-coreml" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Corvelis/irodori-tts-coreml.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1E1CD6DA76B664D9D4779764 /* IrodoriTTSV5 */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 65983F16D0635B4FBC2ADD27 /* XCRemoteSwiftPackageReference "irodori-tts-coreml" */;
+			productName = IrodoriTTSV5;
+		};
+		1ED3A95DD23794F41890AFFD /* KoeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KoeCore;
+		};
+		338B0C369A5519A2409B38B4 /* KoeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KoeCore;
+		};
+		6046D75DE1791040F761526B /* IrodoriTTSV5 */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 65983F16D0635B4FBC2ADD27 /* XCRemoteSwiftPackageReference "irodori-tts-coreml" */;
+			productName = IrodoriTTSV5;
+		};
+		68CD50929FFAF8D449EA8954 /* IrodoriTTSV5 */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 65983F16D0635B4FBC2ADD27 /* XCRemoteSwiftPackageReference "irodori-tts-coreml" */;
+			productName = IrodoriTTSV5;
+		};
+		7A804E349207C9EF1C46328A /* KoeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KoeCore;
+		};
+		9C30F1196A6907E941878DB5 /* KoeCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KoeCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1D4FDD9396FAA536A0B84AFD /* Project object */;
+}
