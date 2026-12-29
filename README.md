@@ -114,7 +114,7 @@ swift test --package-path Packages/KoeCore   # 集計、RTF、失敗・異常終
 
 ## アイコン
 
-声の波の一筆書き。`swift design/make-icon.swift App/Assets.xcassets/AppIcon.appiconset/AppIcon.png` と `ICON_LAYER=1 swift design/make-icon.swift App/AppIcon.icon/Assets/line.png` で書き出す。
+口を開けて声を出す横顔の一筆書き。`swift design/make-icon.swift App/Assets.xcassets/AppIcon.appiconset/AppIcon.png` と `ICON_LAYER=1 swift design/make-icon.swift App/AppIcon.icon/Assets/line.png` で書き出す。
 
 ## ライセンス
 
